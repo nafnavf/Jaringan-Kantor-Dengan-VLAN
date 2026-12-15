@@ -38,4 +38,5 @@ Selain itu, router difungsikan sebagai DHCP Server untuk memberikan alamat IP se
 
 #
 
-<img width="327" height="320" alt="image" src="https://github.com/user-attachments/assets/1c5558f4-83cd-41f3-87a5-9737d3d30180" />
+<img width="327" height="320" alt="image" src="https://github.com/user-attachments/assets/1c5558f4-83cd-41f3-87a5-9737d3d30180" /> <img width="327" height="320" alt="image" src="https://github.com/user-attachments/assets/950bedde-be7a-43bb-9e7c-11b72504cb64" />
+
